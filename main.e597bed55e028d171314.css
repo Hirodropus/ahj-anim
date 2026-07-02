@@ -1,0 +1,36 @@
+* {
+  box-sizing: border-box;
+}
+
+.collapse-container {
+  max-width: 600px;
+  margin: 50px auto;
+}
+
+.collapse-toggle {
+  display: inline-block;
+  padding: 14px 30px;
+  background: #007bff;
+  color: #fff;
+  border: 1px solid #007bff;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 20px;
+  font-weight: 700;
+  transition: background 0.15s ease-in-out, border-color 0.15s ease-in-out;
+}
+.collapse-toggle:hover {
+  background: #0069d9;
+  border-color: #0062cc;
+}
+
+.collapse-content {
+  height: 0;
+  overflow: hidden;
+  transition: height 0.35s ease;
+  background: #f8f9fa;
+  padding: 0 15px;
+}
+
+
+/*# sourceMappingURL=main.e597bed55e028d171314.css.map*/
